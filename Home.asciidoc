@@ -1,0 +1,13 @@
+Welcome to the intellj-quickoperation wiki!
+ctrl+f 查找
+ctrl+r 替换
+ctrl+alt+b 切换到所有的子类
+Ctrl+n 查询所有的类
+ctrl+alt+L 格式化代码
+alt+左右键 切换到打开的左右类
+alt+enter 代码提示自动补
+快捷网址https://blog.csdn.net/weixin_42189233/article/details/80566249
+
+intellj控制台乱码
+help中编辑默认属性，最后一行添加
+-Dfile.encoding=UTF-8 
